@@ -1,15 +1,15 @@
 # ChunkyBot
 Overview
 
-ChunkyBot is a chatbot project designed to improve URL handling and responses. It leverages AI techniques to process input URLs, generate responses, and enhance user interaction.
+ChunkyBot is an AI-powered chatbot designed to enhance URL handling and generate intelligent responses. It helps users interact more efficiently with links, providing a better and faster understanding of the content behind URLs. The project is modular, making it easy to add new features or improve existing ones.
 
 Features
 
-Process and analyze URLs efficiently
+Analyze and process URLs efficiently
 
-Generate intelligent responses
+Generate context-aware responses
 
-Modular design for easy updates and improvements
+Modular architecture for easy updates
 
 Environment variables support for API keys
 
@@ -23,14 +23,14 @@ Navigate to the project folder:
 
 cd ChunkyBot
 
-Install dependencies (if any, e.g., Python packages):
+Install dependencies (if using Python packages):
 
 pip install -r requirements.txt
 Usage
 
 Create a .env file in the root directory.
 
-Add your API keys or configuration variables in .env.
+Add your API keys or configuration variables:
 
 OPENAI_API_KEY=your_api_key_here
 
@@ -39,6 +39,11 @@ Run the chatbot:
 python main.py
 Contributing
 
-Make sure .env or any secret files are never pushed.
+Never push .env or any secret files.
 
+Fork the repository and submit pull requests for improvements.
+
+License
+
+This project is open-source under the MIT License.
 Fork the repository and submit pull requests for improvements.
