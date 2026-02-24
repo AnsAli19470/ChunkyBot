@@ -1,0 +1,12 @@
+openai
+langchain
+langchain-core
+langchain-openai
+langchain-community
+langchain-text-splitters
+faiss-cpu
+beautifulsoup4
+requests
+gradio
+python-dotenv
+tiktoken
